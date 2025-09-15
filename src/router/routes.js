@@ -1,6 +1,6 @@
 
 /********************VIEWS IMPORTATION******************/
-import login from '../views/login.js';
+import login from '../views/login_view.js';
 import dashboard_collaborator from '../views/collaborator/dashboard_collaborator.js';
 import dashboard_admin from '../views/admin/dashboard_admin.js';
 
@@ -35,6 +35,4 @@ export default function router(){
             router();  
         }
     })
-    
-    
 }
